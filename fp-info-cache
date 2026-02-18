@@ -1,4 +1,4 @@
-27043210256559916
+27044981605012224
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -107113,6 +107113,13 @@ Varistor VF
 0
 2
 2
+dual_RS232_hub_footprints
+DSUB-9_horizontal_stickout
+
+
+0
+11
+10
 dual_RS232_hub_footprints
 QFN50P500X500X100-33N-D
 VQFN-RHB-32
