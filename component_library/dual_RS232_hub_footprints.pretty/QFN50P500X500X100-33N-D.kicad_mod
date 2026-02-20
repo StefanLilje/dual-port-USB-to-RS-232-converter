@@ -11,8 +11,8 @@
 		(uuid "ef8cf12a-8e45-42f3-bfa0-6172ac36fdbd")
 		(effects
 			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
+				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -52,6 +52,7 @@
 			)
 		)
 	)
+	(clearance 0.125)
 	(attr smd)
 	(fp_circle
 		(center -2.875 -2.5)
@@ -124,6 +125,34 @@
 		(fill no)
 		(layer "F.CrtYd")
 		(uuid "69912463-6714-406a-ae78-31c76e4d620a")
+	)
+	(pad "" smd roundrect
+		(at -0.85 -0.85 90)
+		(size 1.5 1.5)
+		(layers "F.Paste")
+		(roundrect_rratio 0.05)
+		(uuid "daae6b60-2c10-4cf1-999c-5d5ca746f265")
+	)
+	(pad "" smd roundrect
+		(at -0.85 0.85 90)
+		(size 1.5 1.5)
+		(layers "F.Paste")
+		(roundrect_rratio 0.05)
+		(uuid "ebd0b5c9-863e-4e01-a321-cd8643d55c8d")
+	)
+	(pad "" smd roundrect
+		(at 0.85 -0.85 90)
+		(size 1.5 1.5)
+		(layers "F.Paste")
+		(roundrect_rratio 0.05)
+		(uuid "18e48ad6-bb93-4101-82f2-ca09ad7e0dc0")
+	)
+	(pad "" smd roundrect
+		(at 0.85 0.85 90)
+		(size 1.5 1.5)
+		(layers "F.Paste")
+		(roundrect_rratio 0.05)
+		(uuid "5a2de624-af29-4111-92bd-58c0355570e9")
 	)
 	(pad "1" smd rect
 		(at -2.45 -1.75 90)
@@ -351,8 +380,8 @@
 	)
 	(pad "33" smd rect
 		(at 0 0)
-		(size 3.55 3.55)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(size 3.45 3.45)
+		(layers "F.Cu" "F.Mask")
 		(thermal_bridge_angle 45)
 		(uuid "30c30303-5469-453e-a809-f1e243705af3")
 	)

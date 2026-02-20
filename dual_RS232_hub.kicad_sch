@@ -5681,6 +5681,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 134.62) (xy 68.58 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33a140ab-988b-4dca-9eb1-570c09326429")
+	)
+	(wire
+		(pts
 			(xy 280.67 96.52) (xy 309.88 96.52)
 		)
 		(stroke
@@ -6371,7 +6381,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 134.62) (xy 45.72 134.62)
+			(xy 44.45 134.62) (xy 53.34 134.62)
 		)
 		(stroke
 			(width 0)
@@ -6428,16 +6438,6 @@
 			(type default)
 		)
 		(uuid "831a6d55-b0c8-4ff1-b50f-5a55a2dc654b")
-	)
-	(wire
-		(pts
-			(xy 53.34 134.62) (xy 63.5 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8375614c-37db-468f-9dad-b574ae007895")
 	)
 	(wire
 		(pts
@@ -6821,6 +6821,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 134.62) (xy 63.5 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a546ab0d-c497-42a8-b382-e79a8c6503e0")
+	)
+	(wire
+		(pts
 			(xy 34.29 153.67) (xy 34.29 152.4)
 		)
 		(stroke
@@ -7058,16 +7068,6 @@
 			(type default)
 		)
 		(uuid "c159c568-4678-4899-83af-0e4aa8a7ed8d")
-	)
-	(wire
-		(pts
-			(xy 50.8 134.62) (xy 53.34 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c246f366-e014-4349-b962-446be9304963")
 	)
 	(wire
 		(pts
@@ -11756,6 +11756,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 96.52 121.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "19d03d5c-6f8a-41f8-b007-d2a32e2a765e")
+		(property "Reference" "#PWR014"
+			(at 96.52 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 96.52 118.364 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 96.52 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "dc0fd2e9-f823-48ee-9d70-91cdaf20a08b")
+		)
+		(instances
+			(project "dual_RS232_hub"
+				(path "/fdf87458-8af3-450b-aa3a-b785f5a68d11"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 309.88 208.28 0)
 		(unit 1)
@@ -12491,71 +12556,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 96.52 121.92 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "350d2d1c-5582-4653-b5fa-ce5eca231b73")
-		(property "Reference" "#PWR014"
-			(at 96.52 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3_IO"
-			(at 96.52 118.364 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 96.52 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "970579e5-d58c-4b31-b863-25a1a2a696c8")
-		)
-		(instances
-			(project "dual_RS232_hub"
-				(path "/fdf87458-8af3-450b-aa3a-b785f5a68d11"
-					(reference "#PWR014")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 234.95 69.85 0)
 		(mirror y)
@@ -13252,7 +13252,7 @@
 		(dnp no)
 		(uuid "440cd0e3-e7ca-40f6-9e97-8071ed4134ab")
 		(property "Reference" "U3"
-			(at 53.594 135.89 0)
+			(at 51.816 131.572 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13261,7 +13261,7 @@
 			)
 		)
 		(property "Value" "USBLC6-2SC6"
-			(at 56.388 135.89 0)
+			(at 46.482 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14549,7 +14549,7 @@
 	)
 	(symbol
 		(lib_id "Device:Polyfuse_Small")
-		(at 48.26 134.62 90)
+		(at 66.04 134.62 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14557,7 +14557,7 @@
 		(dnp no)
 		(uuid "660dba57-51d8-4b9c-8814-e8f724404a46")
 		(property "Reference" "F1"
-			(at 48.26 131.064 90)
+			(at 66.04 131.064 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14565,7 +14565,7 @@
 			)
 		)
 		(property "Value" "200mA"
-			(at 48.514 132.588 90)
+			(at 66.294 132.588 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14573,7 +14573,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
-			(at 53.34 133.35 0)
+			(at 71.12 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14583,7 +14583,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 48.26 134.62 0)
+			(at 66.04 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14592,7 +14592,7 @@
 			)
 		)
 		(property "Description" "Resettable fuse, polymeric positive temperature coefficient, small symbol"
-			(at 48.26 134.62 0)
+			(at 66.04 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17634,7 +17634,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 63.5 134.62 0)
+		(at 71.12 134.62 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17642,7 +17642,7 @@
 		(dnp no)
 		(uuid "c11d6f85-c3bb-4b29-9f34-8d4467d7309b")
 		(property "Reference" "#PWR016"
-			(at 63.5 138.43 0)
+			(at 71.12 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17651,7 +17651,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 63.5 131.064 0)
+			(at 71.12 131.064 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17659,7 +17659,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 134.62 0)
+			(at 71.12 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17668,7 +17668,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 134.62 0)
+			(at 71.12 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17677,7 +17677,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 63.5 134.62 0)
+			(at 71.12 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
