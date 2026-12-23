@@ -1,4 +1,5 @@
 ## A very simple USB to RS-232 Converter
+This device was intendedn for remote control of Testequipment like Agilent 34401A over RS-232 since commercial options are very expensive, or do not provide the necessary handshaking signals on the DTR/DSR lines. It works directly with such test equipment in the default configuration using Picocom with the following arguments: -b 9600 -y e -d 7 -p 2 --omap crcrlf
 # features:
 - 2 fully independent ports
 - full RS-232 including hardware flow control and handshaking
